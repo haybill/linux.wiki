@@ -1,8 +1,8 @@
 ## DAX documentation in the kernel
 
-[Direct Access for files (top of tree](
+* [Direct Access for files (top of tree](
 https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/Documentation/filesystems/dax.txt)
-[Direct Access for files (v4.4)](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/Documentation/filesystems/dax.txt?id=afd2ff9b7e1b367172f18ba7f693dfb62bdcb2dc)
+* [Direct Access for files (v4.4)](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/Documentation/filesystems/dax.txt?id=afd2ff9b7e1b367172f18ba7f693dfb62bdcb2dc)
 
 ## the state of DAX as an experimental feature, etc
 
