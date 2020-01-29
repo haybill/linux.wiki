@@ -35,14 +35,14 @@ Setting up a Ubuntu 16.04 environment that can compile and run the 4.4 Linux ker
    2. sudo vi /etc/default/grub 
    3. sudo update-grub
 10. Install the 4.4 kernel
-   1. cd ~/ocfs2-linux/
-   2. sudo make INSTALL_MOD_STRIP=1 modules_install
-   3. sudo make install
+    1. cd ~/ocfs2-linux/
+    2. sudo make INSTALL_MOD_STRIP=1 modules_install
+    3. sudo make install
 11. Boot into the 4.4 kernel: sudo reboot
 12. Setup ext4 DAX
-   1. verify: grep memmap /proc/cmdline 
-   2. verify: dmesg | grep "type 12"
-   3. lsblk
-   4. sudo mkfs.ext4 -F /dev/pmem0 
-   5. sudo mkdir -p /mnt/ext4-pmem0
-   6. sudo mount -o dax /dev/pmem0 /mnt/ext4-pmem0
+    1. verify: grep memmap /proc/cmdline 
+    2. verify: dmesg | grep "type 12"
+    3. lsblk
+    4. sudo mkfs.ext4 -F /dev/pmem0 
+    5. sudo mkdir -p /mnt/ext4-pmem0
+    6. sudo mount -o dax /dev/pmem0 /mnt/ext4-pmem0
