@@ -5,9 +5,7 @@ Setting up a Ubuntu 16.04 environment that can compile and run the 4.4 Linux ker
    1. sudo apt-get update
    2. sudo apt-get upgrade
 3. Setup the kernel build tools
-   1. Setup some source packages in /etc/apt/apt.conf
-   2. sudo apt-get build-dep linux linux-image-$(uname -r)
-   3. sudo apt-get install git htop vim libncurses-dev flex bison openssl libssl-dev dkms libelf-dev libudev-dev libpci-dev libiberty-dev autoconf
+   1. sudo apt-get install git htop vim build-essential kernel-package fakeroot libncurses5-dev libssl-dev ccache bison flex
 4. Set the Linux kernel source code
    1. Get the Linux kernel source code: git clone https://github.com/haybill/linux.git ocfs2-linux
    2. cd ~/ocfs2-linux/
