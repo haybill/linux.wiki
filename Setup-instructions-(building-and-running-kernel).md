@@ -1,7 +1,9 @@
 Setting up a Ubuntu 16.04 environment that can compile and run the 4.4 Linux kernel with the 1st iteration of the OCFS2-DAX.
 
 1. Install Ubuntu 16.04
-2. Setup networking so you can install additional packages/etc
+2. Setup networking so you can install additional packages/etc and update the system
+   1. sudo apt-get update
+   2. sudo apt-get upgrade
 3. Setup the kernel build tools
    1. Setup some source packages in /etc/apt/apt.conf
    2. sudo apt-get build-dep linux linux-image-$(uname -r)
